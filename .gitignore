@@ -1,0 +1,25 @@
+# ملفات النظام والمحررات
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# محررات الأكواد
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-*
+
+# سجلات وأخطاء
+*.log
+npm-debug.log*
+
+# ملفات مؤقتة
+*.tmp
+*.bak
+*~
+
+# البيانات الشخصية والمفاتيح (لا تُرفع أبدًا)
+.env
+.env.*
+*.pem
+*.key
